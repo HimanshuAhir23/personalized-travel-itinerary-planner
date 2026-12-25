@@ -1,6 +1,10 @@
-# 🌍 WanderWise AI — Personalized Travel Itinerary Planner
+# WanderWise AI · Travel itinerary planner
 
-> AI-powered travel planning that creates personalized, day-by-day itineraries tailored to your budget, interests, and travel style.
+WanderWise turns a destination, dates, budget and interests into a daily itinerary. A React client sends preferences to a FastAPI backend. Supabase supports persistence, and the planner can run in demo mode without a Groq key.
+
+[FastAPI backend](backend/) · [React client](frontend/) · [Database](supabase/) · [Documentation](docs/)
+
+**Example to try.** Plan a two-day visit to Indore with a modest budget and an interest in food and history. Change the budget and check the daily costs against the new limit. Treat generated prices and travel times as estimates.
 
 ![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
@@ -189,7 +193,12 @@ DemoProvider    →  Fallback (deterministic sample data)
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
+
+```bash
+git clone https://github.com/HimanshuAhir23/personalized-travel-itinerary-planner.git
+cd personalized-travel-itinerary-planner
+```
 
 ### Prerequisites
 - Python 3.11+
